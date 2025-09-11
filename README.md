@@ -4,9 +4,9 @@
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=navnathgunjal07&label=Profile%20views&color=0e75b6&style=flat" alt="navnathgunjal07" /> </p>
 
-- 🔭 I’m currently working on [Codieal](https://github.com/NavnathGunjal07/codeial)
+- 🔭 I’m currently working on [Seevvy](https://github.com/NavnathGunjal07/seevvy)
 
-- 🌱 I’m currently learning **Node JS,React JS,VUE**
+- 🌱 I’m currently learning **Langchain, GenAI, **
 
 - 💬 Ask me about **JavaScript, Java, Node JS**
 
