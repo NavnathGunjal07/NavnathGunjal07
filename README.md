@@ -1,56 +1,59 @@
-# Hi there 👋, I am Navnath Gunjal
+# Hi, I'm Navnath Gunjal 👋
 
-> Hardworking and Passionate developer. Love building project ranging from frontend all the way to backend
+**Full-stack developer** working at a product startup. I build web apps end to end: TypeScript APIs, React and Angular frontends, PostgreSQL data models, and AWS services. Currently **open to new developer roles**.
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=navnathgunjal07&label=Profile%20views&color=0e75b6&style=flat" alt="navnathgunjal07" /> </p>
+- 🚀 Building [**LearnBase**](https://www.learnbaseai.in), an AI coding tutor (my own product)
+- 💼 Day job: full-stack development at a startup (Node.js, Angular, AWS)
+- 🎓 Trained at **Coding Ninjas**
+- 🌱 Learning: LLM apps and GenAI tooling
+- 📫 Reach me: **gunjalnavnath50@gmail.com** · [LinkedIn](https://linkedin.com/in/navnathgunjal)
 
-- 🔭 I’m currently working on [Seevvy](https://github.com/NavnathGunjal07/seevvy)
+## What I work on
 
-- 🌱 I’m currently learning **Langchain, GenAI, **
+- **Full-stack features** in TypeScript: Node.js/Express APIs with Angular and React frontends
+- **AWS**: DynamoDB data modelling, Cognito auth
+- **Data migration and sync scripts** moving and reconciling data between systems
+- **AI features**: LLM chat over WebSockets, prompt pipelines, content generation
 
-- 💬 Ask me about **JavaScript, Java, Node JS**
+## Featured project
 
-- 📫 How to reach me **gunjalnavnath50@gmail.com**
+### [LearnBase](https://www.learnbaseai.in)
 
-- 📄 Know about my experiences [https://drive.google.com/file/d/1LECQM4lTDXuNsFWtwtZiGbsDER_VSZa4/view?usp=sharing](https://drive.google.com/file/d/1LECQM4lTDXuNsFWtwtZiGbsDER_VSZa4/view?usp=sharing)
+An AI coding tutor that guides learners through topics with adaptive lessons, quizzes, coding exercises with an AI coach, concept visualizations, mock interviews and certificates.
 
+- **Frontend:** React 18, TypeScript, Vite, Tailwind CSS
+- **Backend:** Node.js 20, Express, WebSocket tutor server, Prisma + PostgreSQL
+- **AI:** Groq (live chat) and Claude (lesson and visualization content)
+- **Also:** Google OAuth with HTTP-only cookie sessions, Piston sandbox for running learner code, CI/CD with GitHub Actions to a self-hosted VM, frontend on Vercel
+
+## Other projects
+
+| Project | What it does | Stack |
+|---|---|---|
+| [BetterDebate](https://github.com/NavnathGunjal07/BetterDebate) | Real-time, turn-based debate arena with join codes, AI feedback on each argument and AI debate summaries | React, Node.js, Express, Prisma, Gemini / Claude / OpenAI |
+| [HumanLoop AI](https://github.com/NavnathGunjal07/humanintheloop) | SaaS MVP for human-supervised AI agents: upload context, chat, then approve or reject each action before it runs | Next.js, NestJS, FastAPI, Prisma, PostgreSQL, pnpm monorepo |
+| [SyncLife](https://github.com/NavnathGunjal07/SyncLife) | Mobile life tracker (meals, workouts, water, finance) synced to Google Sheets, with an AI coach that "calls" you at set times | React Native (Expo), Node.js, Express, Prisma, Groq |
+| [face-dash](https://github.com/NavnathGunjal07/face-dash) | Real-time face detection across multiple camera streams with live alerts | React, Redux, Hono, WebSockets, Go worker, Docker |
+| [REST Client Studio](https://github.com/NavnathGunjal07/Dev-API) | Postman-style API client inside VS Code: params, headers, auth, body types | VS Code Extension API, JavaScript |
+| [envcheck](https://github.com/NavnathGunjal07/envcheck) | Zero-dependency, type-safe environment variable validator, published on npm as `@navnathgunjal/envcheck` | TypeScript, tsup, Vitest |
+
+## Tech stack
+
+**Languages:** TypeScript · JavaScript · Java · Go · SQL
+
+**Frontend:** React · Next.js · Angular · React Native (Expo) · Redux · Tailwind CSS · HTML/CSS
+
+**Backend:** Node.js · Express · NestJS · Hono · WebSockets · REST APIs
+
+**Data:** PostgreSQL · Prisma · DynamoDB · MySQL · MongoDB · Redis
+
+**Cloud & tools:** AWS (DynamoDB, Cognito) · Vercel · Docker · GitHub Actions · Git
 
 <div>
-  <img src="https://github-readme-stats.vercel.app/api?username=navnathgunjal07&show_icons=true&theme=radical"/>
-  <img  src="https://github-readme-stats.vercel.app/api/top-langs/?username=navnathgunjal07&layout=compact"/>
+  <img src="https://github-readme-stats.vercel.app/api?username=navnathgunjal07&show_icons=true&theme=radical" height="160"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=navnathgunjal07&layout=compact&theme=radical" height="160"/>
 </div>
 
-## Technologies currently using
+## Connect
 
-### Frontend
-
-<div>
-  <img  alt="HTML5" src="https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white"/>
-  <img  alt="CSS3" src="https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white"/>
-  <img  alt="JavaScript" src="https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E"/>
-  <img  alt="React" src="https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB"/>
-  <img  alt="Redux" src="https://img.shields.io/badge/redux-%23593d88.svg?style=for-the-badge&logo=redux&logoColor=white"/>  
-</div>
-
-### Backend
-
-<div>
-  <img  alt="NodeJS" src="https://img.shields.io/badge/node.js-%2343853D.svg?style=for-the-badge&logo=node-dot-js&logoColor=white"/>
-  <img  alt="Express.js" src="https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB"/>
-  <img  alt="MySQL" src="https://img.shields.io/badge/mysql-%2300f.svg?style=for-the-badge&logo=mysql&logoColor=white"/>
-  <img  alt="MongoDB" src ="https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white"/>
-  <img  alt="Redis" src="https://img.shields.io/badge/redis-%23DD0031.svg?style=for-the-badge&logo=redis&logoColor=white"/>  
-</div>
-
-<br />
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://codepen.io/sidharthgunjal" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/codepen.svg" alt="@sidharthgunjal" height="30" width="40" /></a>
-<a href="https://linkedin.com/in/navnathgunjal" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="navnathgunjal" height="30" width="40" /></a>
-<a href="https://instagram.com/sidharthgunjal" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="sidharthgunjal" height="30" width="40" /></a>
-<a href="https://www.hackerrank.com/gunjalnavnath50" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/hackerrank.svg" alt="gunjalnavnath50" height="30" width="40" /></a>
-<a href="https://www.leetcode.com/sidharth_gunjal" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" alt="sidharth_gunjal" height="30" width="40" /></a>
-</p>
-
-
+[LinkedIn](https://linkedin.com/in/navnathgunjal) · [LeetCode](https://www.leetcode.com/sidharth_gunjal) · [HackerRank](https://www.hackerrank.com/gunjalnavnath50) · [CodePen](https://codepen.io/sidharthgunjal)
